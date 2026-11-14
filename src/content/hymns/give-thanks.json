@@ -1,0 +1,151 @@
+{
+  "number": "055",
+  "titleZh": "獻上感恩的心",
+  "titleEn": "Give Thanks",
+  "lyricist": "Henry Smith",
+  "composer": "Henry Smith",
+  "year": "1978",
+  "scripture": "帖撒羅尼迦前書 5:18 · 哥林多後書 8:9 · 1 Thessalonians 5:18 · 2 Corinthians 8:9",
+  "ccli": "20285",
+  "youtubeId": "blbslHDgceY",
+  "background": {
+    "zh": "由 Henry Smith 於 1978 年作詞作曲。當時他自神學院畢業後求職受阻，且面臨視力退化退行性眼疾，但在教會聽到牧師傳講哥林多後書 8:9（主雖富足卻為我們成為貧窮，叫我們因祂的貧窮可以成為富足），深受激勵而寫下此詩。1986 年收錄於 Don Moen 的同名讚美專輯《Give Thanks》（Integrity's Hosanna! Music）後廣傳於全球教會。CCLI 歌曲編號 20285。本檔案收錄中英歌詞，請於教會使用時依 CCLI 授權規範播放與投影。",
+    "en": "Written by Henry Smith in 1978. After graduating from seminary and struggling to find work while coping with a degenerative condition that left him legally blind, he was inspired by a sermon on 2 Corinthians 8:9 (\"though He was rich, yet for your sake He became poor, that you through His poverty might become rich\"). It became globally known through Don Moen's 1986 live worship album \"Give Thanks\" (Integrity's Hosanna! Music). CCLI Song #20285. Lyrics included for display under your church's CCLI license."
+  },
+  "stanzas": [
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "獻上感恩的心，",
+        "歸給至聖全能神，",
+        "因他賜下獨生子",
+        "主耶穌基督，"
+      ],
+      "en": [
+        "Give thanks with a grateful heart,",
+        "give thanks to the Holy One.",
+        "Give thanks because He’s given",
+        "Jesus Christ His Son"
+      ],
+      "startSeconds": 12
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "獻上感恩的心，",
+        "歸給至聖全能神，",
+        "因他賜下獨生子",
+        "主耶穌基督，"
+      ],
+      "en": [
+        "Give thanks with a grateful heart,",
+        "give thanks to the Holy One.",
+        "Give thanks because He’s given",
+        "Jesus Christ His Son"
+      ],
+      "startSeconds": 38
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "如今軟弱者已得剛強，",
+        "貧窮者已成富足，",
+        "都因為主已成就了大事，"
+      ],
+      "en": [
+        "And now let the weak say I am strong,",
+        "let the poor say I am rich",
+        "because of what the Lord has done for us."
+      ],
+      "startSeconds": 60
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "如今軟弱者已得剛強，",
+        "貧窮者已成富足，",
+        "都因為主已成就了大事，"
+      ],
+      "en": [
+        "And now let the weak say I am strong,",
+        "let the poor say I am rich",
+        "because of what the Lord has done for us."
+      ],
+      "startSeconds": 84
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "獻上感恩的心，",
+        "歸給至聖全能神，",
+        "因他賜下獨生子",
+        "主耶穌基督，"
+      ],
+      "en": [
+        "Give thanks with a grateful heart,",
+        "give thanks to the Holy One.",
+        "Give thanks because He’s given",
+        "Jesus Christ His Son"
+      ],
+      "startSeconds": 107
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "獻上感恩的心，",
+        "歸給至聖全能神，",
+        "因他賜下獨生子",
+        "主耶穌基督，"
+      ],
+      "en": [
+        "Give thanks with a grateful heart,",
+        "give thanks to the Holy One.",
+        "Give thanks because He’s given",
+        "Jesus Christ His Son"
+      ],
+      "startSeconds": 131
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "如今軟弱者已得剛強，",
+        "貧窮者已成富足，",
+        "都因為主已成就了大事，"
+      ],
+      "en": [
+        "And now let the weak say I am strong,",
+        "let the poor say I am rich",
+        "because of what the Lord has done for us."
+      ],
+      "startSeconds": 152
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "如今軟弱者已得剛強，",
+        "貧窮者已成富足，",
+        "都因為主已成就了大事，"
+      ],
+      "en": [
+        "And now let the weak say I am strong,",
+        "let the poor say I am rich",
+        "because of what the Lord has done for us."
+      ],
+      "startSeconds": 175
+    },
+    {
+      "type": "refrain",
+      "zh": [
+        "感恩，感恩。"
+      ],
+      "en": [
+        "Give thanks, give thanks."
+      ],
+      "startSeconds": 198
+    }
+  ]
+}
