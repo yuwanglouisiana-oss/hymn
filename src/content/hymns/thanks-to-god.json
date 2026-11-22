@@ -1,0 +1,260 @@
+{
+  "number": "014",
+  "titleZh": "感謝神",
+  "titleEn": "Thanks to God",
+  "lyricist": "August Ludvig Storm",
+  "composer": "Johannes Alfred Hultman",
+  "year": "1891",
+  "scripture": "帖撒羅尼迦前書 5:18 · 1 Thessalonians 5:18",
+  "youtubeId": "JryazmklV28",
+  "background": {
+    "zh": "原詞為瑞典救世軍軍官 August Ludvig Storm 於 1891 年以瑞典文寫成的〈Tack, min Gud, för vad som varit〉，全詩在順境與逆境中皆向神獻上感謝；1910 年由 Johannes Alfred Hultman 譜曲傳唱。中文歌詞收錄於《生命聖詩》第 446 首（譯自 Carl E. Backstrom 1931 年的英文譯本〈Thanks to God for My Redeemer〉）；此處並列之英文歌詞採用 Norman Johnson 於 1966 年的英譯版本（© 1966, 1968 Singspiration, Inc.）。教會公開使用與投影時，請依相關版權或 CCLI 授權規範辦理。",
+    "en": "Originally written in Swedish in 1891 as \"Tack, min Gud, för vad som varit\" by Swedish Salvation Army officer August Ludvig Storm, offering thanks to God in both blessing and hardship, and set to music by Johannes Alfred Hultman in 1910. The Chinese text is from Hymns of Life (《生命聖詩》) #446 (translated from Carl E. Backstrom's 1931 English translation, \"Thanks to God for My Redeemer\"). The English text included here is Norman Johnson's 1966 translation (© 1966, 1968 Singspiration, Inc.). Please observe applicable copyright or CCLI licensing for church display."
+  },
+  "stanzas": [
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "感謝神，賜我救贖主，",
+        "感謝神，豐富預備，"
+      ],
+      "en": [
+        "Thanks O God for boundless mercy",
+        "From Thy gracious throne above"
+      ],
+      "startSeconds": 7
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "感謝神，過去的同在，",
+        "感謝神，處在我旁，"
+      ],
+      "en": [
+        "Thanks for ev'ry need provided",
+        "From the fullness of Thy love"
+      ],
+      "startSeconds": 14
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "感謝神，賜溫暖春天，",
+        "感謝神，淒涼秋景，"
+      ],
+      "en": [
+        "Thanks for daily toil and labor",
+        "And for rest when shadows fall"
+      ],
+      "startSeconds": 23
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "感謝神，抹乾我眼淚，",
+        "感謝神，賜我安寧。"
+      ],
+      "en": [
+        "Thanks for love of friend and neighbor",
+        "And Thy goodness unto all"
+      ],
+      "startSeconds": 30
+    },
+    {
+      "type": "verse",
+      "number": 2,
+      "zh": [
+        "感謝神，禱告蒙應允，",
+        "感謝神，未蒙垂聽，"
+      ],
+      "en": [
+        "Thanks for thorns as well as roses",
+        "Thanks for weakness and for health"
+      ],
+      "startSeconds": 38
+    },
+    {
+      "type": "verse",
+      "number": 2,
+      "zh": [
+        "感謝神，我曾經風暴，",
+        "感謝神，豐富供應，"
+      ],
+      "en": [
+        "Thanks for clouds as well as sunshine",
+        "Thanks for poverty and wealth"
+      ],
+      "startSeconds": 45
+    },
+    {
+      "type": "verse",
+      "number": 2,
+      "zh": [
+        "感謝神，賜我苦與樂，",
+        "在絕望裏得安慰，"
+      ],
+      "en": [
+        "Thanks for pain as well as pleasure",
+        "All Thou sendest day by day"
+      ],
+      "startSeconds": 53
+    },
+    {
+      "type": "verse",
+      "number": 2,
+      "zh": [
+        "感謝神，賜無限恩典，",
+        "感謝神，無比慈愛。"
+      ],
+      "en": [
+        "And Thy Word our dearest treasure",
+        "Shedding light upon our way"
+      ],
+      "startSeconds": 60
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "感謝神，賜路旁玫瑰，",
+        "感謝神，玫瑰有刺，"
+      ],
+      "en": [
+        "Thanks O God for home and fireside",
+        "Where we share our daily bread"
+      ],
+      "startSeconds": 78
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "感謝神，賜家庭溫暖，",
+        "感謝神，有福盼望，"
+      ],
+      "en": [
+        "Thanks for hours of sweet communion",
+        "When by Thee our souls are fed"
+      ],
+      "startSeconds": 86
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "感謝神，賜喜樂憂愁，",
+        "感謝神，屬天安寧，"
+      ],
+      "en": [
+        "Thanks for grace in time of sorrow",
+        "And for joy and peace in Thee"
+      ],
+      "startSeconds": 94
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "感謝神，賜明天盼望，",
+        "要感謝直到永遠。"
+      ],
+      "en": [
+        "Thanks for hope today tomorrow",
+        "And for all eternity"
+      ],
+      "startSeconds": 102
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "感謝神，賜路旁玫瑰，",
+        "感謝神，玫瑰有刺，"
+      ],
+      "en": [
+        "Thanks O God for home and fireside",
+        "Where we share our daily bread"
+      ],
+      "startSeconds": 120
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "感謝神，賜家庭溫暖，",
+        "感謝神，有福盼望，"
+      ],
+      "en": [
+        "Thanks for hours of sweet communion",
+        "When by Thee our souls are fed"
+      ],
+      "startSeconds": 128
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "感謝神，賜喜樂憂愁，",
+        "感謝神，屬天安寧，"
+      ],
+      "en": [
+        "Thanks for grace in time of sorrow",
+        "And for joy and peace in Thee"
+      ],
+      "startSeconds": 136
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "感謝神，賜明天盼望，",
+        "要感謝直到永遠。"
+      ],
+      "en": [
+        "Thanks for hope today tomorrow",
+        "And for all eternity"
+      ],
+      "startSeconds": 143
+    },
+    {
+      "type": "refrain",
+      "zh": [
+        "感謝神，賜喜樂憂愁，",
+        "感謝神，屬天安寧，"
+      ],
+      "en": [
+        "Thanks for grace in time of sorrow",
+        "And for joy and peace in Thee"
+      ],
+      "startSeconds": 150
+    },
+    {
+      "type": "refrain",
+      "zh": [
+        "感謝神，賜明天盼望，",
+        "要感謝直到永遠。"
+      ],
+      "en": [
+        "Thanks for hope today tomorrow",
+        "And for all eternity"
+      ],
+      "startSeconds": 158
+    },
+    {
+      "type": "refrain",
+      "zh": [
+        "感謝神，賜明天盼望，",
+        "要感謝直到永遠。"
+      ],
+      "en": [
+        "Thanks for hope today tomorrow",
+        "And for all eternity"
+      ],
+      "startSeconds": 165
+    }
+  ]
+}
