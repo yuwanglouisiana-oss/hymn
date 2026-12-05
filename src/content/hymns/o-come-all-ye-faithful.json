@@ -1,0 +1,124 @@
+{
+  "number": "036",
+  "titleZh": "齊來崇拜",
+  "titleEn": "O Come, All Ye Faithful",
+  "lyricist": "John Francis Wade",
+  "composer": "John Francis Wade",
+  "year": "c. 1743",
+  "scripture": "路加福音 2:13-16 · Luke 2:13-16",
+  "youtubeId": "zRyjdrQBV4o",
+  "background": {
+    "zh": "拉丁文原詞〈Adeste Fideles〉與曲調一般歸於十八世紀英國樂譜抄寫員 John Francis Wade（約 1743 年抄錄，1751 年出版）；英文譯詞主要由 Frederick Oakeley 於 1841 年譯成（1852 年修訂定稿）。中文歌詞為劉廷芳、楊蔭瀏於 1934 年為《普天頌讚》合譯的經典譯本，第二節「由上主的上主，光明的光明……是生成，非造成」呼應《尼西亞信經》對基督神性的宣認。原曲與英、中傳統譯詞均已進入公有領域。",
+    "en": "The Latin text (\"Adeste Fideles\") and tune are traditionally attributed to 18th-century English music copyist John Francis Wade (c. 1743, published in 1751). The widely sung English translation is primarily by Frederick Oakeley (1841, revised 1852). The Chinese translation here is the classic 1934 Hymns of Universal Praise (《普天頌讚》) rendering by Timothy Tingfang Lew (劉廷芳) and Yang Yinliu (楊蔭瀏); the second verse echoes the Nicene Creed's confession of Christ's divinity. Both the tune and the traditional English and Chinese texts are in the public domain."
+  },
+  "stanzas": [
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "齊來宗主信徒，快樂又歡欣",
+        "齊來 一齊來，大家上伯利恆",
+        "來朝見聖嬰，天使王已降生"
+      ],
+      "en": [
+        "O come all ye faithful, joyful and triumphant",
+        "O come ye, o come ye to Bethlehem",
+        "Come and behold Him",
+        "Born the King of Angels"
+      ],
+      "startSeconds": 20
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "齊來虔誠同崇拜",
+        "齊來虔誠同崇拜",
+        "齊來虔誠同崇拜，主基督"
+      ],
+      "en": [
+        "O come let us adore Him",
+        "O come let us adore Him",
+        "O come let us adore Him",
+        "Christ the Lord"
+      ],
+      "startSeconds": 47
+    },
+    {
+      "type": "verse",
+      "number": 2,
+      "zh": [
+        "由上主的上主，光明的光明",
+        "虛心並不嫌童貞女胎中生",
+        "真主的真主，是生成，非造成"
+      ],
+      "en": [
+        "God of God",
+        "Light of light",
+        "Lo, he abhors not the Virgin’s womb",
+        "Very God, begotten, not created"
+      ],
+      "startSeconds": 73
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "齊來虔誠同崇拜",
+        "齊來虔誠同崇拜",
+        "齊來虔誠同崇拜，主基督"
+      ],
+      "en": [
+        "O come let us adore Him",
+        "O come let us adore Him",
+        "O come let us adore Him",
+        "Christ the Lord"
+      ],
+      "startSeconds": 100
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "天使結成樂隊，歡然同歌唱",
+        "光明眾天軍來高聲同讚揚",
+        "至高的處所，榮耀歸與君王"
+      ],
+      "en": [
+        "Sing choirs of angels",
+        "Sing in exultation",
+        "Sing all ye citizens of heav’n above",
+        "Glory to God, glory in the highest"
+      ],
+      "startSeconds": 135
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "齊來虔誠同崇拜",
+        "齊來虔誠同崇拜",
+        "齊來虔誠同崇拜，主基督"
+      ],
+      "en": [
+        "O come let us adore Him",
+        "O come let us adore Him",
+        "O come let us adore Him",
+        "Christ the Lord"
+      ],
+      "startSeconds": 162
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "齊來虔誠同崇拜",
+        "齊來虔誠同崇拜",
+        "齊來虔誠同崇拜，主基督"
+      ],
+      "en": [
+        "O come let us adore Him",
+        "O come let us adore Him",
+        "O come let us adore Him",
+        "Christ the Lord"
+      ],
+      "startSeconds": 180
+    }
+  ]
+}
