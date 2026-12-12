@@ -1,0 +1,172 @@
+{
+  "number": "077",
+  "titleZh": "每一天",
+  "titleEn": "Day by Day",
+  "lyricist": "Lina Sandell",
+  "composer": "Oscar Ahnfelt",
+  "year": "1865",
+  "scripture": "申命記 33:25 · Deuteronomy 33:25",
+  "youtubeId": "AGcfpcvoQdM",
+  "background": {
+    "zh": "瑞典文原詞〈Blott en dag〉由被譽為「瑞典的芬妮·克羅斯比」之詩人 Lina Sandell-Berg（1832–1903）於 1865 年寫成。她 26 歲時曾親眼目睹父親在船難中溺斃，卻在傷痛中經歷神日復一日的安慰與保守，寫下多首充滿赤子信靠的聖詩；1872 年由 Oscar Ahnfelt 譜曲傳唱。英文歌詞為 Andrew L. Skoog 於 1921 年翻譯的經典譯本（〈Day by Day〉），第二節引用申命記 33:25「你的日子如何，你的力量也必如何」。原詞曲與英、中傳統譯詞均已進入公有領域。",
+    "en": "Originally written in Swedish in 1865 as \"Blott en dag\" by Lina Sandell-Berg (1832–1903), often called the \"Fanny Crosby of Sweden.\" After witnessing her father's tragic drowning at age 26, she poured her childlike trust in God's daily care into her hymns. Oscar Ahnfelt composed the tune in 1872, and Andrew L. Skoog translated the text into English in 1921. The second verse echoes Deuteronomy 33:25 (\"as thy days, so shall thy strength be\"). The tune and traditional lyrics are in the public domain."
+  },
+  "stanzas": [
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "每一天所渡過的每一刻，",
+        "我得著能力勝過試探；"
+      ],
+      "en": [
+        "Day by day, and with each passing moment,",
+        "Strength I find to meet my trials here;"
+      ],
+      "startSeconds": 26
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "我依靠天父周詳的供應，",
+        "我不用再恐慌與掛念。"
+      ],
+      "en": [
+        "Trusting in my Father’s wise bestowment,",
+        "I’ve no cause for worry or for fear."
+      ],
+      "startSeconds": 39
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "祂的心極仁慈無可測度，",
+        "祂每天都有最好安排，"
+      ],
+      "en": [
+        "He whose heart is kind beyond all measure",
+        "Gives unto each day what He deems best—"
+      ],
+      "startSeconds": 51
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "不論憂或喜祂慈愛顯明，",
+        "勞苦中祂賜安泰。"
+      ],
+      "en": [
+        "Lovingly, its part of pain and pleasure,",
+        "Mingling toil with peace and rest."
+      ],
+      "startSeconds": 64
+    },
+    {
+      "type": "verse",
+      "number": 2,
+      "zh": [
+        "每一天主自己與我相親，",
+        "每時刻賜下格外憐恤；"
+      ],
+      "en": [
+        "Every day, the Lord Himself is near me",
+        "With a special mercy for each hour;"
+      ],
+      "startSeconds": 76
+    },
+    {
+      "type": "verse",
+      "number": 2,
+      "zh": [
+        "我掛慮主願安慰與擔當，",
+        "祂的名為策士與權能。"
+      ],
+      "en": [
+        "All my cares He fain would bear, and cheer me,",
+        "He whose name is Counselor and Pow’r."
+      ],
+      "startSeconds": 89
+    },
+    {
+      "type": "verse",
+      "number": 2,
+      "zh": [
+        "祂保護祂的兒女如珍寶，",
+        "祂熱心必要成全這事；"
+      ],
+      "en": [
+        "The protection of His child and treasure",
+        "Is a charge that on Himself He laid;"
+      ],
+      "startSeconds": 102
+    },
+    {
+      "type": "verse",
+      "number": 2,
+      "zh": [
+        "你日子如何力量也如何，",
+        "這是祂向我應許。"
+      ],
+      "en": [
+        "“As thy days, thy strength shall be in measure,”",
+        "This the pledge to me He made."
+      ],
+      "startSeconds": 114
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "幫助我當我在困難危急，",
+        "讓我全心信靠祢應許；"
+      ],
+      "en": [
+        "Help me then in every tribulation",
+        "So to trust Thy promises, O Lord,"
+      ],
+      "startSeconds": 150
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "讓我享受祢安慰的甜蜜，",
+        "教導我祢神聖的話語。"
+      ],
+      "en": [
+        "That I lose not faith’s sweet consolation",
+        "Offered me within Thy holy Word."
+      ],
+      "startSeconds": 168
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "幫助我當困苦艱難來臨，",
+        "牽著我就像慈父的手，"
+      ],
+      "en": [
+        "Help me, Lord, when toil and trouble meeting,",
+        "E’er to take, as from a father’s hand,"
+      ],
+      "startSeconds": 180
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "zh": [
+        "每一天每一刻飛逝無影，",
+        "引導我進應許之地。(×2)"
+      ],
+      "en": [
+        "One by one, the days, the moments fleeting,",
+        "Till I reach the promised land. (×2)"
+      ],
+      "startSeconds": 193
+    }
+  ]
+}
