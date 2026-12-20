@@ -1,0 +1,225 @@
+{
+  "number": "039",
+  "titleZh": "聖善夜",
+  "titleEn": "O Holy Night",
+  "lyricist": "Placide Cappeau, John S. Dwight, 林婉容",
+  "composer": "Adolphe Adam, 林婉容",
+  "year": "1847 / 2016",
+  "scripture": "路加福音 2:11-14 · 以賽亞書 9:6 · Luke 2:11-14 · Isaiah 9:6",
+  "ccli": "7075423",
+  "youtubeId": "vePdqblDtW8",
+  "background": {
+    "zh": "原曲為 1847 年法國經典聖誕聖詩〈Minuit, chrétiens〉（詞：Placide Cappeau，曲：Adolphe Adam；英文版由 John S. Dwight 於 1855 年譯成〈O Holy Night〉）。本版本收錄於小羊詩歌（Lamb Music）2016 年同名專輯《聖善夜》，由林婉容擔任中文翻譯、橋段詞曲與主唱，倪兆康英文翻譯，Blair Masters 編曲，橋段呼應以賽亞書 9:6 的預言。CCLI 歌曲編號 7075423。本檔案收錄中英歌詞，請於教會使用時依 CCLI 授權規範播放與投影。",
+    "en": "Based on the classic 1847 French Christmas carol \"Minuit, chrétiens\" (words by Placide Cappeau, music by Adolphe Adam; 1855 English text by John S. Dwight). This version is from Lamb Music's (小羊詩歌) 2016 album \"O Holy Night,\" with Chinese translation, newly written bridge (echoing Isaiah 9:6), and lead vocals by Wan-Rong Lin (林婉容), English bridge translation by Ni Zhaokang (倪兆康), and arrangement by Blair Masters. CCLI Song #7075423. Lyrics included for display under your church's CCLI license."
+  },
+  "stanzas": [
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "喔！聖善夜！群星閃爍多光明",
+        "在伯利恆，救主今夜降生"
+      ],
+      "en": [
+        "O holy night! The stars are brightly shining,",
+        "It is the night of the dear Savior’s birth."
+      ],
+      "startSeconds": 7
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "迷茫大地，罪惡虛空中嘆息",
+        "直到晨曦顯現，帶來黎明"
+      ],
+      "en": [
+        "Long lay the world in sin and error pining,",
+        "Till He appeared and the soul felt its worth."
+      ],
+      "startSeconds": 24
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "真光顯現，恩典照亮世人",
+        "揮別長夜，迎接榮耀早晨"
+      ],
+      "en": [
+        "A thrill of hope the weary world rejoices,",
+        "For yonder breaks a new and glorious morn."
+      ],
+      "startSeconds": 42
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "俯伏敬拜！讓讚美聲傳萬邦"
+      ],
+      "en": [
+        "Fall on your knees! O hear the angel voices!"
+      ],
+      "startSeconds": 59
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "喔！聖善夜！救主基督降生",
+        "喔！聖善夜！救主基督降生"
+      ],
+      "en": [
+        "O night divine, O night when Christ was born;",
+        "O night divine, O night, O night divine!"
+      ],
+      "startSeconds": 75
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "喔！聖善夜！群星閃爍多光明",
+        "在伯利恆，救主今夜降生"
+      ],
+      "en": [
+        "O holy night! The stars are brightly shining,",
+        "It is the night of the dear Savior’s birth."
+      ],
+      "startSeconds": 107
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "迷茫大地，罪惡虛空中嘆息",
+        "直到晨曦顯現，帶來黎明"
+      ],
+      "en": [
+        "Long lay the world in sin and error pining,",
+        "Till He appeared and the soul felt its worth."
+      ],
+      "startSeconds": 124
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "zh": [
+        "真光顯現，恩典照亮世人",
+        "揮別長夜，迎接榮耀早晨"
+      ],
+      "en": [
+        "A thrill of hope the weary world rejoices,",
+        "For yonder breaks a new and glorious morn."
+      ],
+      "startSeconds": 142
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "俯伏敬拜！讓讚美聲傳萬邦"
+      ],
+      "en": [
+        "Fall on your knees! O hear the angel voices!"
+      ],
+      "startSeconds": 159
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "喔！聖善夜！救主基督降生",
+        "喔！聖善夜！救主基督降生"
+      ],
+      "en": [
+        "O night divine, O night when Christ was born;",
+        "O night divine, O night, O night divine!"
+      ],
+      "startSeconds": 175
+    },
+    {
+      "type": "bridge",
+      "zh": [
+        "政權必擔在祂肩上",
+        "馬槽嬰孩是萬王之王",
+        "看祂不張揚不喧嚷",
+        "祂來為作贖罪羔羊 (×2)"
+      ],
+      "en": [
+        "See, in the lowly cattle stall,",
+        "Born without pomp or trumpet call,",
+        "On His shoulder all pow’r will fall,",
+        "Lamb of God, Ruler of all! (×2)"
+      ],
+      "startSeconds": 207
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "俯伏敬拜！讓讚美聲傳萬邦"
+      ],
+      "en": [
+        "Christ is the Lord! O praise His name forever!"
+      ],
+      "startSeconds": 243
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "喔！尊貴、榮耀、能力永遠歸祂"
+      ],
+      "en": [
+        "His power and glory evermore proclaim!"
+      ],
+      "startSeconds": 258
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "尊貴、榮耀、能力永遠歸祂"
+      ],
+      "en": [
+        "His power and glory evermore proclaim!"
+      ],
+      "startSeconds": 274
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "俯伏敬拜！讓讚美聲傳萬邦"
+      ],
+      "en": [
+        "Christ is the Lord! O praise His name forever!"
+      ],
+      "startSeconds": 291
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "喔！尊貴、榮耀、能力永遠歸祂"
+      ],
+      "en": [
+        "His power and glory evermore proclaim!"
+      ],
+      "startSeconds": 306
+    },
+    {
+      "type": "chorus",
+      "zh": [
+        "尊貴、榮耀、能力永遠歸祂"
+      ],
+      "en": [
+        "His power and glory evermore proclaim!"
+      ],
+      "startSeconds": 321
+    },
+    {
+      "type": "refrain",
+      "zh": [
+        "永永遠遠歸祂"
+      ],
+      "en": [
+        "Evermore proclaim!"
+      ],
+      "startSeconds": 338
+    }
+  ]
+}
