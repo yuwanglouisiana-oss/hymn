@@ -1,0 +1,213 @@
+{
+  "number": "038b",
+  "titleZh": "聖誕佳音（英文版）",
+  "titleEn": "The First Noel (English)",
+  "lyricist": "Traditional English Carol",
+  "composer": "Traditional English Carol (arr. John Stainer)",
+  "year": "1823 / 1833",
+  "scripture": "路加福音 2:8-14 · 馬太福音 2:1-11 · Luke 2:8-14 · Matthew 2:1-11",
+  "youtubeId": "cIRVJ7ahUnw",
+  "background": {
+    "zh": "傳統英國康瓦爾（Cornwall）聖誕頌歌，約起源於十六至十七世紀，最早印行於 1823 年及 1833 年（William Sandys 編《Carols Ancient and Modern》），並由 John Stainer 編配和聲流傳至今。全詩六節細述天使向牧羊人報佳音、東方博士追隨景星朝拜聖嬰，以及全地同聲頌讚救主救贖之恩。本頁為純英文演唱版本（主體顯示英文歌詞），下方並附《普天頌讚》沈子高 1933 年經典中文譯詞供對照；原詞曲與傳統譯詞皆已進入公有領域。",
+    "en": "A traditional English carol of Cornish origin dating back to the 16th–17th centuries, first published in 1823 and 1833 (in William Sandys's \"Carols Ancient and Modern\") and famously harmonized by John Stainer. Its six verses retell the angels' announcement to the shepherds, the Magi following the star to Bethlehem, and a closing call to praise Christ our Redeemer. This entry is for a pure English performance (English displayed as primary) with the classic 1933 Chinese translation from Hymns of Universal Praise (《普天頌讚》, translated by Shen Zigao) shown alongside. Both text and tune are in the public domain."
+  },
+  "stanzas": [
+    {
+      "type": "verse",
+      "number": 1,
+      "primaryLang": "en",
+      "zh": [
+        "天使初報聖誕佳音，",
+        "先向田間貧苦牧人；",
+        "牧人正當看守羊群，",
+        "嚴冬方冷，長夜已深。"
+      ],
+      "en": [
+        "The first Noel the angel did say",
+        "Was to certain poor shepherds in fields as they lay;",
+        "In fields where they lay keeping their sheep,",
+        "On a cold winter’s night that was so deep."
+      ],
+      "startSeconds": 16.58
+    },
+    {
+      "type": "chorus",
+      "primaryLang": "en",
+      "zh": [
+        "歡欣，歡欣，歡欣，歡欣，",
+        "天國君王今日降生。"
+      ],
+      "en": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel."
+      ],
+      "startSeconds": 49.1
+    },
+    {
+      "type": "verse",
+      "number": 2,
+      "primaryLang": "en",
+      "zh": [
+        "牧人抬頭見一景星，",
+        "遠在東方，燦爛晶明，",
+        "發出奇光，照耀世塵，",
+        "不分晝夜，光彩永恆。"
+      ],
+      "en": [
+        "They looked up and saw a star",
+        "Shining in the east, beyond them far,",
+        "And to the earth it gave great light,",
+        "And so it continued both day and night."
+      ],
+      "startSeconds": 61.665
+    },
+    {
+      "type": "chorus",
+      "primaryLang": "en",
+      "zh": [
+        "歡欣，歡欣，歡欣，歡欣，",
+        "天國君王今日降生。"
+      ],
+      "en": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel."
+      ],
+      "startSeconds": 100.36
+    },
+    {
+      "type": "verse",
+      "number": 3,
+      "primaryLang": "en",
+      "zh": [
+        "博士三人，因見星光，",
+        "遠道而來，離別家鄉；",
+        "專心一意，尋求君王，",
+        "追隨景星，不問路長。"
+      ],
+      "en": [
+        "And by the light of that same star",
+        "Three wise men came from country far;",
+        "To seek for a king was their intent,",
+        "And to follow the star wherever it went."
+      ],
+      "startSeconds": 118.76
+    },
+    {
+      "type": "chorus",
+      "primaryLang": "en",
+      "zh": [
+        "歡欣，歡欣，歡欣，歡欣，",
+        "天國君王今日降生。"
+      ],
+      "en": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel."
+      ],
+      "startSeconds": 151
+    },
+    {
+      "type": "verse",
+      "number": 4,
+      "primaryLang": "en",
+      "zh": [
+        "景星導引，渡漠越荒，",
+        "到伯利恆，停留其上，",
+        "景星射照馬棚光芒，",
+        "嬰孩耶穌，馬槽為床。"
+      ],
+      "en": [
+        "This star drew nigh to the northwest;",
+        "O’er Bethlehem it took its rest;",
+        "And there it did both stop and stay,",
+        "Right o’er the place where Jesus lay."
+      ],
+      "startSeconds": 169.852
+    },
+    {
+      "type": "chorus",
+      "primaryLang": "en",
+      "zh": [
+        "歡欣，歡欣，歡欣，歡欣，",
+        "天國君王今日降生。"
+      ],
+      "en": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel."
+      ],
+      "startSeconds": 202.752
+    },
+    {
+      "type": "verse",
+      "number": 5,
+      "primaryLang": "en",
+      "zh": [
+        "博士三人，大家走進，",
+        "屈膝展拜，虔誠虛心，",
+        "敬將禮物奉獻尊君，",
+        "乳香，沒藥，又有黃金。"
+      ],
+      "en": [
+        "Then entered in those wise men three,",
+        "Full reverently upon their knee,",
+        "And offered there, in His presence,",
+        "Their gold, and myrrh, and frankincense."
+      ],
+      "startSeconds": 220.792
+    },
+    {
+      "type": "chorus",
+      "primaryLang": "en",
+      "zh": [
+        "歡欣，歡欣，歡欣，歡欣，",
+        "天國君王今日降生。"
+      ],
+      "en": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel."
+      ],
+      "startSeconds": 253.774
+    },
+    {
+      "type": "verse",
+      "number": 6,
+      "primaryLang": "en",
+      "zh": [
+        "我眾齊來，同氣同聲，",
+        "讚美上主，太初之道，",
+        "主發一言，創化萬有，",
+        "主捨寶血，蒼生再造。"
+      ],
+      "en": [
+        "Then let us all with one accord",
+        "Sing praises to our heavenly Lord,",
+        "That hath made heaven and earth of naught,",
+        "And with His blood our life hath bought."
+      ],
+      "startSeconds": 272.274
+    },
+    {
+      "type": "chorus",
+      "primaryLang": "en",
+      "zh": [
+        "歡欣，歡欣，歡欣，歡欣，",
+        "天國君王今日降生。"
+      ],
+      "en": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel."
+      ],
+      "startSeconds": 304.894
+    },
+    {
+      "type": "refrain",
+      "primaryLang": "en",
+      "zh": [
+        "天國君王今日降生。"
+      ],
+      "en": [
+        "Born is the King of Israel."
+      ],
+      "startSeconds": 321.854
+    }
+  ]
+}
