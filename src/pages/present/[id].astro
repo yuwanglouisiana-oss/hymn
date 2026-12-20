@@ -83,21 +83,40 @@ const syncPoints = hymn.stanzas
         slides.map((slide, index) => {
           const label = stanzaLabel(slide);
           return (
-            <section class="slide" data-index={index + 1} aria-hidden="true">
+            <section class="slide" data-index={index + 1} data-primary={slide.primaryLang ?? 'zh'} aria-hidden="true">
               <p class="slide__label">
                 <span class="lang-zh">{label.zh}</span> <span>{label.en}</span>
                 {slide.totalParts > 1 && <span class="slide__part">{slide.part + 1}/{slide.totalParts}</span>}
               </p>
-              <div class="slide__zh lang-zh">
-                {slide.zh.map((line) => (
-                  <p>{line}</p>
-                ))}
-              </div>
-              <div class="slide__en">
-                {slide.en.map((line) => (
-                  <p>{line}</p>
-                ))}
-              </div>
+              {
+                slide.primaryLang === 'en' ? (
+                  <>
+                    <div class="slide__en">
+                      {slide.en.map((line) => (
+                        <p>{line}</p>
+                      ))}
+                    </div>
+                    <div class="slide__zh lang-zh">
+                      {slide.zh.map((line) => (
+                        <p>{line}</p>
+                      ))}
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <div class="slide__zh lang-zh">
+                      {slide.zh.map((line) => (
+                        <p>{line}</p>
+                      ))}
+                    </div>
+                    <div class="slide__en">
+                      {slide.en.map((line) => (
+                        <p>{line}</p>
+                      ))}
+                    </div>
+                  </>
+                )
+              }
             </section>
           );
         })
@@ -551,6 +570,31 @@ const syncPoints = hymn.stanzas
 
   .slide__en {
     margin-top: var(--space-lg);
+  }
+
+  /* When a slide is sung in English, English takes the primary visual hierarchy
+     and Chinese sits below as the muted translation. */
+  .slide[data-primary='en'] .slide__en {
+    margin-top: 0;
+  }
+
+  .slide[data-primary='en'] .slide__en p {
+    font-style: normal;
+    font-weight: 600;
+    font-size: calc(clamp(2.1rem, 6vw, 5.5rem) * var(--fit-scale, 1));
+    line-height: 1.35;
+    color: var(--color-ink-strong);
+  }
+
+  .slide[data-primary='en'] .slide__zh {
+    margin-top: var(--space-lg);
+  }
+
+  .slide[data-primary='en'] .slide__zh p {
+    font-weight: 400;
+    font-size: calc(clamp(1.75rem, 4.5vw, 4rem) * var(--fit-scale, 1));
+    line-height: 1.45;
+    color: var(--color-ink-muted);
   }
 
   .deck__zone {

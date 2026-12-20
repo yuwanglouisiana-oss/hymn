@@ -94,7 +94,7 @@ const { id } = Astro.params;
         hymn.stanzas.map((stanza) => {
           const label = stanzaLabel(stanza);
           return (
-            <div class="stanza">
+            <div class="stanza" data-primary={stanza.primaryLang ?? 'zh'}>
               <p class="stanza-label">
                 <span class="lang-zh">{label.zh}</span>
                 <span class="stanza-label__en">{label.en}</span>
@@ -366,11 +366,37 @@ const { id } = Astro.params;
     margin: 0;
   }
 
-  /* Verse-by-verse: stacked, ZH above EN */
+  /* When a stanza is sung in English, emphasize English as primary and mute Chinese */
+  .stanza[data-primary='en'] .stanza-en p {
+    font-size: var(--text-lg);
+    color: var(--color-ink-strong);
+    font-style: normal;
+    line-height: 1.8;
+  }
+
+  .stanza[data-primary='en'] .stanza-zh p {
+    font-size: var(--text-md);
+    color: var(--color-ink-muted);
+    line-height: 1.8;
+  }
+
+  /* Verse-by-verse: stacked, primary language above secondary */
   .lyrics[data-view='interleaved'] .stanza {
     display: flex;
     flex-direction: column;
     gap: var(--space-sm);
+  }
+
+  .lyrics[data-view='interleaved'] .stanza[data-primary='en'] .stanza-label {
+    order: 0;
+  }
+
+  .lyrics[data-view='interleaved'] .stanza[data-primary='en'] .stanza-en {
+    order: 1;
+  }
+
+  .lyrics[data-view='interleaved'] .stanza[data-primary='en'] .stanza-zh {
+    order: 2;
   }
 
   /* Side by side: two columns per stanza */
@@ -405,8 +431,11 @@ const { id } = Astro.params;
     display: block;
   }
 
-  .lyrics[data-view='single'] .stanza-en p {
+  .lyrics[data-view='single'] .stanza-en p,
+  .lyrics[data-view='single'] .stanza-zh p {
     font-style: normal;
+    color: var(--color-ink);
+    font-size: var(--text-lg);
   }
 
   .background,

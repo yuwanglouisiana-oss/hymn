@@ -4,6 +4,15 @@ import { glob } from 'astro/loaders';
 const stanzaSchema = z.object({
   type: z.enum(['verse', 'chorus', 'refrain', 'bridge']),
   number: z.number().optional(),
+  /** Optional custom bilingual label (e.g. individual song title within a medley). */
+  label: z
+    .object({
+      zh: z.string(),
+      en: z.string(),
+    })
+    .optional(),
+  /** Singing language for this stanza (defaults to 'zh'). When 'en', English is emphasized as primary. */
+  primaryLang: z.enum(['zh', 'en']).optional(),
   zh: z.array(z.string()),
   en: z.array(z.string()),
   /** Seconds into the YouTube track where this stanza begins, for synced present mode. */

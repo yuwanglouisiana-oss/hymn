@@ -1,0 +1,551 @@
+{
+  "number": "080",
+  "titleZh": "五首聖誕歌",
+  "titleEn": "Five Christmas Songs",
+  "lyricist": "Isaac Watts, 游智婷 Sandy Yu, John Francis Wade, Traditional, 曾祥怡 Grace Tseng",
+  "composer": "George F. Handel, 陳麒安 Andy Chen, John Francis Wade, Traditional, 曾祥怡 Grace Tseng",
+  "year": "2024",
+  "scripture": "路加福音 2:10-14 · Luke 2:10-14",
+  "youtubeId": "FtvoQJTJW3c",
+  "background": {
+    "zh": "讚美之泉（Stream of Praise）《聖誕報佳音 2024》聖誕組曲，串聯五首聖誕詩歌與敬拜歌曲：《普世歡騰》（詞：Isaac Watts，曲：George F. Handel）、《一同齊聲宣揚》（詞：游智婷，曲：陳麒安，CCLI #7166711）、《齊來崇拜》（詞曲：John Francis Wade）、《We Wish You a Merry Christmas》（英國傳統聖誕歌謠）與《好喜歡與你在一起》（詞曲：曾祥怡，CCLI #7238668）。歌曲中英交替演唱，主唱語言以主體字體顯示，另一語言並列對照。教會公開使用與投影時，請依 CCLI 授權規範辦理。",
+    "en": "Stream of Praise's (讚美之泉) 2024 Christmas medley combining five songs: \"Joy to the World\" (Isaac Watts / George F. Handel), \"Let's Proclaim\" (Sandy Yu / Andy Chen, CCLI #7166711), \"O Come, All Ye Faithful\" (John Francis Wade), \"We Wish You a Merry Christmas\" (traditional English carol), and \"I Really Love to Be With You\" (Grace Tseng, CCLI #7238668). Sung alternately in Chinese and English — each section emphasizes the active singing language as primary alongside the translation. Please observe CCLI licensing for church display."
+  },
+  "stanzas": [
+    {
+      "type": "verse",
+      "number": 1,
+      "label": {
+        "zh": "普世歡騰",
+        "en": "Joy to the World"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "普世歡騰 救主降臨",
+        "大地迎接君王"
+      ],
+      "en": [
+        "Joy to the world! The Lord is come",
+        "Let earth receive her King"
+      ],
+      "startSeconds": 3.044
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "label": {
+        "zh": "普世歡騰",
+        "en": "Joy to the World"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "惟願眾心 預備地方",
+        "諸天萬物歌唱 (×2)",
+        "諸天 諸天 萬物歌唱"
+      ],
+      "en": [
+        "Let every heart prepare Him room",
+        "And heaven and nature sing (×2)",
+        "And heaven, and heaven, and nature sing"
+      ],
+      "startSeconds": 12.053
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "label": {
+        "zh": "普世歡騰",
+        "en": "Joy to the World"
+      },
+      "primaryLang": "en",
+      "zh": [
+        "普世歡騰 救主降臨",
+        "大地迎接君王"
+      ],
+      "en": [
+        "Joy to the world! The Lord is come",
+        "Let earth receive her King"
+      ],
+      "startSeconds": 26.484
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "label": {
+        "zh": "普世歡騰",
+        "en": "Joy to the World"
+      },
+      "primaryLang": "en",
+      "zh": [
+        "惟願眾心 預備地方",
+        "諸天萬物歌唱",
+        "諸天 諸天 萬物歌唱"
+      ],
+      "en": [
+        "Let every heart prepare Him room",
+        "And heaven and nature sing",
+        "And heaven, and heaven, and nature sing"
+      ],
+      "startSeconds": 35.66
+    },
+    {
+      "type": "refrain",
+      "label": {
+        "zh": "普世歡騰",
+        "en": "Joy to the World"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "諸天萬物歌唱 (×2)",
+        "諸天 諸天 萬物歌唱"
+      ],
+      "en": [
+        "And heaven and nature sing (×2)",
+        "And heaven, and heaven, and nature sing"
+      ],
+      "startSeconds": 49.758
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "一同齊聲宣揚",
+        "en": "Let's Proclaim"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "讓我們一同齊聲宣揚",
+        "傳報大好的消息"
+      ],
+      "en": [
+        "So let us come and proclaim His name",
+        "Spread Good News to all the earth"
+      ],
+      "startSeconds": 63.354
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "一同齊聲宣揚",
+        "en": "Let's Proclaim"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "耶穌降生在世上 使你我有盼望",
+        "黑暗中充滿亮光"
+      ],
+      "en": [
+        "Jesus, born into this world, He came down to give us hope",
+        "In the dark, He is the light"
+      ],
+      "startSeconds": 73.156
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "一同齊聲宣揚",
+        "en": "Let's Proclaim"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "讓我們一同齊聲讚美",
+        "名叫平安的君王",
+        "耶穌降生在世上 一切再也不一樣"
+      ],
+      "en": [
+        "So let us come and proclaim His name",
+        "For He is the prince of peace",
+        "Jesus, born into this world, we will never be the same"
+      ],
+      "startSeconds": 79.537
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "一同齊聲宣揚",
+        "en": "Let's Proclaim"
+      },
+      "primaryLang": "en",
+      "zh": [
+        "所以今天我們說聲「聖誕快樂」"
+      ],
+      "en": [
+        "So we say, \"Merry Christmas\" today"
+      ],
+      "startSeconds": 91.216
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "一同齊聲宣揚",
+        "en": "Let's Proclaim"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "讓我們一同齊聲宣揚",
+        "傳報大好的消息"
+      ],
+      "en": [
+        "So let us come and proclaim His name",
+        "Spread Good News to all the earth"
+      ],
+      "startSeconds": 97.68
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "一同齊聲宣揚",
+        "en": "Let's Proclaim"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "耶穌降生在世上 使你我有盼望",
+        "黑暗中充滿亮光"
+      ],
+      "en": [
+        "Jesus, born into this world, He came down to give us hope",
+        "In the dark, He is the light"
+      ],
+      "startSeconds": 105.897
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "一同齊聲宣揚",
+        "en": "Let's Proclaim"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "讓我們一同齊聲讚美",
+        "名叫平安的君王",
+        "耶穌降生在世上 一切再也不一樣"
+      ],
+      "en": [
+        "So let us come and proclaim His name",
+        "For He is the prince of peace",
+        "Jesus, born into this world, we will never be the same"
+      ],
+      "startSeconds": 112.278
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "一同齊聲宣揚",
+        "en": "Let's Proclaim"
+      },
+      "primaryLang": "en",
+      "zh": [
+        "所以今天我們說聲「聖誕快樂」"
+      ],
+      "en": [
+        "So we say, \"Merry Christmas\" today"
+      ],
+      "startSeconds": 123.915
+    },
+    {
+      "type": "refrain",
+      "label": {
+        "zh": "一同齊聲宣揚",
+        "en": "Let's Proclaim"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "耶穌降生在世上",
+        "一切再也不一樣"
+      ],
+      "en": [
+        "Jesus, born into this world",
+        "We will never be the same"
+      ],
+      "startSeconds": 131.339
+    },
+    {
+      "type": "refrain",
+      "label": {
+        "zh": "一同齊聲宣揚",
+        "en": "Let's Proclaim"
+      },
+      "primaryLang": "en",
+      "zh": [
+        "所以今天我們說聲「聖誕快樂」"
+      ],
+      "en": [
+        "So we say, \"Merry Christmas\" today"
+      ],
+      "startSeconds": 141.14
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "label": {
+        "zh": "齊來崇拜",
+        "en": "O Come, All Ye Faithful"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "齊來眾主信徒 快樂又歡欣",
+        "齊來一齊來 大家上伯利恆",
+        "來朝見聖嬰 天使王已降生"
+      ],
+      "en": [
+        "O come, all ye faithful, joyful and triumphant",
+        "O come ye, o come ye to Bethlehem",
+        "O come and behold Him, born the King of Angels"
+      ],
+      "startSeconds": 152.735
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "齊來崇拜",
+        "en": "O Come, All Ye Faithful"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "齊來虔誠同敬拜 (×2)",
+        "齊來虔誠同敬拜 主基督"
+      ],
+      "en": [
+        "O come, let us adore Him (×2)",
+        "O come, let us adore Him, Christ the Lord"
+      ],
+      "startSeconds": 179.679
+    },
+    {
+      "type": "verse",
+      "number": 2,
+      "label": {
+        "zh": "齊來崇拜",
+        "en": "O Come, All Ye Faithful"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "天使結成樂隊 歡然同歌唱",
+        "光明眾天軍 來高聲同讚揚",
+        "至高的處所 榮耀歸於君王"
+      ],
+      "en": [
+        "O sing, choirs of angels, sing in exultation",
+        "Sing, all ye citizens of heav’n above",
+        "Glory to God, glory in the highest"
+      ],
+      "startSeconds": 199.908
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "齊來崇拜",
+        "en": "O Come, All Ye Faithful"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "齊來虔誠同敬拜 (×2)",
+        "齊來虔誠同敬拜 主基督"
+      ],
+      "en": [
+        "O come, let us adore Him (×2)",
+        "O come, let us adore Him, Christ the Lord"
+      ],
+      "startSeconds": 226.726
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "齊來崇拜",
+        "en": "O Come, All Ye Faithful"
+      },
+      "primaryLang": "en",
+      "zh": [
+        "齊來虔誠同敬拜 (×2)",
+        "齊來虔誠同敬拜 主基督"
+      ],
+      "en": [
+        "O come, let us adore Him (×2)",
+        "O come, let us adore Him, Christ the Lord"
+      ],
+      "startSeconds": 244.786
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "祝你聖誕快樂",
+        "en": "We Wish You a Merry Christmas"
+      },
+      "primaryLang": "en",
+      "zh": [
+        "我們祝你聖誕快樂 (×3)",
+        "並祝新年快樂"
+      ],
+      "en": [
+        "We wish you a Merry Christmas (×3)",
+        "And a Happy New Year"
+      ],
+      "startSeconds": 268.226
+    },
+    {
+      "type": "verse",
+      "number": 1,
+      "label": {
+        "zh": "祝你聖誕快樂",
+        "en": "We Wish You a Merry Christmas"
+      },
+      "primaryLang": "en",
+      "zh": [
+        "我們帶來好消息，給你和你的家人",
+        "我們祝你聖誕快樂",
+        "並祝新年快樂"
+      ],
+      "en": [
+        "Good tidings we bring to you and your kin",
+        "We wish you a Merry Christmas",
+        "And a Happy New Year"
+      ],
+      "startSeconds": 279.195
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "祝你聖誕快樂",
+        "en": "We Wish You a Merry Christmas"
+      },
+      "primaryLang": "en",
+      "zh": [
+        "我們祝你聖誕快樂 (×3)",
+        "並祝新年快樂"
+      ],
+      "en": [
+        "We wish you a Merry Christmas (×3)",
+        "And a Happy New Year"
+      ],
+      "startSeconds": 291.416
+    },
+    {
+      "type": "refrain",
+      "label": {
+        "zh": "邀請同唱",
+        "en": "Come & Sing"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "大家來吧 一起來唱吧"
+      ],
+      "en": [
+        "Everybody! Come and sing with us!"
+      ],
+      "startSeconds": 303.428
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "祝你聖誕快樂",
+        "en": "We Wish You a Merry Christmas"
+      },
+      "primaryLang": "en",
+      "zh": [
+        "我們祝你聖誕快樂",
+        "並祝新年快樂"
+      ],
+      "en": [
+        "We wish you a Merry Christmas",
+        "And a Happy New Year"
+      ],
+      "startSeconds": 314.564
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "好喜歡與你在一起",
+        "en": "I Really Love to Be With You"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "好喜歡與你在一起",
+        "分享生活 分享愛",
+        "沒有批判和論斷",
+        "心完全敞開"
+      ],
+      "en": [
+        "I really love to be with you",
+        "Sharing life and sharing grace",
+        "We won’t criticize or judge",
+        "Hearts are open wide"
+      ],
+      "startSeconds": 326.034
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "好喜歡與你在一起",
+        "en": "I Really Love to Be With You"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "好喜歡與你在一起",
+        "像耶穌一樣地愛",
+        "你我不孤單 這裡有愛"
+      ],
+      "en": [
+        "I really love to be with you",
+        "Loving just as Christ would do",
+        "We are not alone because we love"
+      ],
+      "startSeconds": 340.173
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "好喜歡與你在一起",
+        "en": "I Really Love to Be With You"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "好喜歡與你在一起",
+        "分享生活 分享愛",
+        "沒有批判和論斷",
+        "心完全敞開"
+      ],
+      "en": [
+        "I really love to be with you",
+        "Sharing life and sharing grace",
+        "We won’t criticize or judge",
+        "Hearts are open wide"
+      ],
+      "startSeconds": 354.312
+    },
+    {
+      "type": "chorus",
+      "label": {
+        "zh": "好喜歡與你在一起",
+        "en": "I Really Love to Be With You"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "好喜歡與你在一起",
+        "像耶穌一樣地愛",
+        "你我不孤單 這裡有愛"
+      ],
+      "en": [
+        "I really love to be with you",
+        "Loving just as Christ would do",
+        "We are not alone because we love"
+      ],
+      "startSeconds": 368.451
+    },
+    {
+      "type": "refrain",
+      "label": {
+        "zh": "好喜歡與你在一起",
+        "en": "I Really Love to Be With You"
+      },
+      "primaryLang": "zh",
+      "zh": [
+        "你我不孤單 (×3)",
+        "你我不孤單 這裡有愛"
+      ],
+      "en": [
+        "We are not alone (×3)",
+        "We are not alone because we love"
+      ],
+      "startSeconds": 382.965
+    }
+  ]
+}

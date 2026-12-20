@@ -22,7 +22,10 @@ const TYPE_LABELS: Record<Stanza['type'], { zh: string; en: string }> = {
   bridge: { zh: '橋段', en: 'Bridge' },
 };
 
-export function stanzaLabel(stanza: Stanza): { zh: string; en: string } {
+export function stanzaLabel(stanza: Pick<Stanza, 'type' | 'number' | 'label'>): { zh: string; en: string } {
+  if (stanza.label) {
+    return stanza.label;
+  }
   const { zh, en } = TYPE_LABELS[stanza.type];
   if (stanza.type === 'verse' && stanza.number) {
     const zhNum = ZH_NUMERALS[stanza.number] ?? String(stanza.number);
@@ -37,6 +40,8 @@ export interface Slide {
   totalParts: number;
   type: Stanza['type'];
   number?: number;
+  label?: Stanza['label'];
+  primaryLang?: Stanza['primaryLang'];
   zh: string[];
   en: string[];
 }
@@ -58,6 +63,8 @@ export function buildSlides(stanzas: Stanza[], maxLines = 4): Slide[] {
         totalParts,
         type: stanza.type,
         number: stanza.number,
+        label: stanza.label,
+        primaryLang: stanza.primaryLang,
         zh: stanza.zh.slice(start, start + maxLines),
         en: stanza.en.slice(start, start + maxLines),
       };
